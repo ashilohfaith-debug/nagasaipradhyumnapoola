@@ -1,3 +1,4 @@
+<img width="128" height="128" alt="claude_furious_typing" src="https://github.com/user-attachments/assets/3467a6fa-513a-4734-bbb6-a1843d556738" />
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Sora&amp;weight=600&amp;size=38&amp;duration=2000&amp;pause=1000&amp;repeat=false&amp;color=8CA3D4&amp;center=true&amp;vCenter=true&amp;width=1000&amp;height=52&amp;lines=Hey%2C+I%27m+Naga+Sai">
@@ -20,7 +21,8 @@
 
 ## an intro
 
-I'm a 19 y/o builder somewhere between research papers, systems, quant finance, mathematical rabbit holes, and unreasonable ideas.
+I'm a 19 y/o builder somewhere between research papers, systems, quant finance, mathematical rabbit holes, and unreasonable ideas. Living in the era of AI, <img width="30" height="30" alt="claude_furious_typing" src="https://github.com/user-attachments/assets/49d0b19a-ab26-4b61-a7fd-799c5d35d3b3" />
+<img width="30" height="30" alt="petclaude" src="https://github.com/user-attachments/assets/1d98b9cc-be38-434c-b1f7-ae6d15f45b7d" /> I leverage powerful models to create sustainable solutions.
 
 <br/>
 

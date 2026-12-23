@@ -20,9 +20,7 @@
 
 ## an intro
 
-I'm a 19 y/o builder somewhere between research papers, systems, quant finance, mathematical rabbit holes, and unreasonable ideas. 
-
-<img width="30" height="30" alt="claude_furious_typing" src="https://github.com/user-attachments/assets/49d0b19a-ab26-4b61-a7fd-799c5d35d3b3" /> Living in the era of AI, I leverage powerful models to create sustainable solutions.
+I'm a 19 y/o builder somewhere between research papers, systems, quant finance, mathematical rabbit holes, and unreasonable ideas. Living in the era of AI, I leverage powerful models to create sustainable solutions. <img width="30" height="30" alt="claude_furious_typing" src="https://github.com/user-attachments/assets/49d0b19a-ab26-4b61-a7fd-799c5d35d3b3" />
 
 <br/>
 
